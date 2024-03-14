@@ -8,24 +8,28 @@ Why it is named PonyGE2? Because it was easier for me to makemy swarm code a sub
 
 * `git clone` this repository to the directory of your choice.
 * `pip install -r requirements.txt`
+* cd src
+* python simulation.py
 
 ## Windows
 
-* Install Python3.12: https://www.python.org/downloads/
-    * Do not forget to add python to PATH (see checked checkbox on the image):
-      ![image](https://github.com/Honza0297/PonyGE2/assets/33093955/41a058a4-9f8b-40c6-b706-90b8a410447d)
-* Install git: https://git-scm.com/download/win
-* Install Microsoft C++: https://visualstudio.microsoft.com/visual-cpp-build-tools/ (sorry, Windows are extremely dumb system for devs :(( )
-    ![image](https://github.com/Honza0297/PonyGE2/assets/33093955/c0f72fd7-6064-43ef-a7a0-dcbe6816e112)
-* Open PowerShell and navigate to the location you want to save this repository to
-* git clone this repository and enter it
+* Most importantly, use linux if you can! If not:
+* Install Windows subsystem for linux and Ubuntu from Microsoft store: 
+    ![image](https://github.com/Honza0297/PonyGE2/assets/33093955/77619354-f7d8-4f37-9fd1-3ebf4fa583a0)
+* Open Ubuntu console (type "Ubuntu" to the "Search" on the taskbar). First run of Ubuntu can take a while.
+* Set username and password (only for Ubuntu, Windows credentials will be untouched).
+* sudo apt-get update
+* git clone this repository
+* cd PonyGE2
 * pip install -r requirements.txt
+* sudo apt-get install -y libgl1-mesa-glx
+* sudo apt install -y python3-pyqt5
+* cd src
+* python3 simulation.py 
 
- 
-* Follow the steps described in linux part of the manual.
+## Simulation parameters
 
-# How to run?
+To be done
 
-* `cd src`
-* `python simulation.py`
-
+* Default parameters: src/swarm/default_parameters.py
+* Parameters file: src/AG_params.txt
