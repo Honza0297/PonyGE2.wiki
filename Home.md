@@ -21,8 +21,11 @@ Why it is named PonyGE2? Because it was easier for me to makemy swarm code a sub
 * sudo apt-get update
 * git clone this repository
 * cd PonyGE2
+* python3 -m venv venv
+* source venv/bin/activate
 * pip install -r requirements.txt
-* sudo apt-get install -y libgl1-mesa-glx
+* sudo apt-get install -y libgl1-mesa*
+* sudo apt-get install libxcb*
 * sudo apt install -y python3-pyqt5
 * cd src
 * python3 simulation.py 
