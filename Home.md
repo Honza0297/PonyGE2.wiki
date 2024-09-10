@@ -13,19 +13,26 @@ Why it is named PonyGE2? Because it was easier for me to makemy swarm code a sub
 
 ## Windows
 
-* Most importantly, use linux if you can! If not:
-* Install Windows subsystem for linux and Ubuntu from Microsoft store: 
+* Most importantly, use linux if you can! Windows is really bad system for... anything. If not:
+* Ensure you have WSL2! if not:
+    * Consider using linux. Please!
+    * Enable... Some Windows virtualization thing (you need PoweShell run as administrator):
+        * dism.exe /online /enable-feature /featurename:VirtualMachinePlatform /all /norestart
+        * Restart your machine and hope everything will boot again...
+    
+    
+* Install Ubuntu Windows subsystem for linux and Ubuntu from Microsoft store: 
     ![image](https://github.com/Honza0297/PonyGE2/assets/33093955/77619354-f7d8-4f37-9fd1-3ebf4fa583a0)
+* It is important to install "plain" Ubuntu (**not **Ubuntu <version>, e.g. Ubuntu 22.04.3 LTS and similar)
 * Open Ubuntu console (type "Ubuntu" to the "Search" on the taskbar). First run of Ubuntu can take a while.
 * Set username and password (only for Ubuntu, Windows credentials will be untouched).
 * sudo apt-get update
+* sudo apt-get upgrade
 * git clone this repository
 * cd PonyGE2
-* python3 -m venv venv
-* source venv/bin/activate
 * pip install -r requirements.txt
-* sudo apt-get install -y libgl1-mesa*
-* sudo apt-get install libxcb*
+* sudo apt-get install -y libgl1-mesa-glx
+* sudo apt install -y libxcb*
 * sudo apt install -y python3-pyqt5
 * cd src
 * python3 simulation.py 
